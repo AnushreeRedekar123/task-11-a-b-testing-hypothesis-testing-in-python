@@ -1,0 +1,13 @@
+A/B Test Summary:
+
+Control Group Conversion Rate: 0.10
+Test Group Conversion Rate: 0.50
+Control Group Avg Revenue: $22.28
+Test Group Avg Revenue: $28.54
+
+T-test p-value: 0.0577
+Decision at alpha = 0.05: Fail to Reject H0
+95% Confidence Interval for Conversion Rate Difference: (0.019, 0.781)
+
+Recommendation:
+No statistically significant difference found. Recommend further testing or analysis before rollout.

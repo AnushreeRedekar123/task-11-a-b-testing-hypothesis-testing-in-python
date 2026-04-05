@@ -1,0 +1,7 @@
+Metric,Control,Test,Difference
+Conversion Rate,0.1,0.5,0.4
+Avg Revenue,22.279999999999998,28.538,6.258000000000003
+p-value,,,0.05773189678497689
+CI Lower,,,0.019044476203440353
+CI Upper,,,0.7809555237965597
+Decision,,,Fail to Reject H0
